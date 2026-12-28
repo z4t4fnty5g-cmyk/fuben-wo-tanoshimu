@@ -1,5 +1,5 @@
 const projects={
-  punch:{title:'クラフトパンチ',description:'紙を差し込み、レバーを押す。穴を開けるまでの動きそのものを楽しむ道具です。',file:'craft-punch.html',note:'クリックで紙の挿入から穴あけ、取り出しまでを再生できます。'},
+  punch:{title:'クラフトパンチ',description:'紙を差し込み、足でペダルを踏んで穴を開けるクラフトパンチです。',file:'craft-punch.html',note:'クリックすると、紙を差し込み、足でペダルを踏んで穴を開ける動きが再生されます。'},
   scissors:{title:'ハサミ',description:'粘土のような取手に、握った跡が残ります。使うたびに自分だけの形に変わっていくハサミです。',file:'scissors.html',note:'取手をクリックして形を変化させ、刃をクリックすると開閉できます。'},
   kote:{title:'こて',description:'ヘラの先端が蝶番で曲がるこて。食材を返す動作を、自分の操作で楽しむ道具です。',file:'kote.html',note:'ヘラの先端をドラッグして角度を変えます。その他の場所をドラッグすると視点が回転します。'}
 };
