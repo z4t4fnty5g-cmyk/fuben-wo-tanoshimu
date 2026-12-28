@@ -14,7 +14,7 @@ function select(key,focus=false){
  const note=document.querySelector('#project-note');note.replaceChildren(Object.assign(document.createElement('span'),{className:'dot'}),document.createTextNode(project.note));
  const link=document.querySelector('#full-view');link.href='./'+project.file;
  viewer.title=project.title+'の3D操作ビューア';
- const url='./'+project.file+'?embed=1';
+ const url='./'+project.file+'?embed=1'+(key==='punch'?'&v=foot':'');
  if(viewer.getAttribute('src')!==url)viewer.setAttribute('src',url);
 }
 buttons.forEach((button,index)=>{
